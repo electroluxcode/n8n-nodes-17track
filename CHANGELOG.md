@@ -1,3 +1,10 @@
+## [1.1.6](https://github.com/electroluxcode/n8n-nodes-17track/compare/v1.1.5...v1.1.6) (2026-11-30)
+
+
+### Bug Fixes
+
+* correct package name and add usage example in README ([1911f0a](https://github.com/electroluxcode/n8n-nodes-17track/commit/1911f0aca90fc31c8d930db628d2bcd2c49b91c0))
+
 ## [1.1.5](https://github.com/electroluxcode/n8n-nodes-17track/compare/v1.1.4...v1.1.5) (2026-11-20)
 
 
