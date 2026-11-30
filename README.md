@@ -1,6 +1,4 @@
-# n8n-nodes-17track
-
-> ⚠️ **Unofficial community package** — not verified by n8n until Creator Portal review.
+# @creative-x-lab/n8n-nodes-17track
 
 n8n community node for [17TRACK](https://www.17track.net/) — cross-border e-commerce order
 tracking for 3500+ carriers.
@@ -39,12 +37,51 @@ Official API doc (11 endpoints): https://asset.17track.net/api/document/v2.4_zh/
 
 ## Installation (community node)
 
-Install via n8n Settings → Community Nodes with the package name `n8n-nodes-17track`.
+Install via n8n **Settings → Community Nodes** with the package name:
 
-Domain behavior (envelope check, error-code classes, batch limits) is aligned with the
-open-source [OpenConnector](https://github.com/oomol-lab/open-connector) 17TRACK provider.
+```
+@creative-x-lab/n8n-nodes-17track
+```
 
-## Publishing note
+## Usage example
 
-Per n8n's Creator Portal requirement (from May 1, 2026), publish via GitHub Actions with
-a provenance statement — use the publish workflow from the `n8n-nodes-starter` template.
+1. Add the **17TRACK** node and select your `17TRACK API` credential.
+2. To register a shipment, set **Resource → Tracking**, **Operation → Register** and fill in
+   **Tracking Numbers** (one or more numbers, comma or newline separated):
+
+   ```
+   4PX3003131010785CN
+   ```
+
+3. To get the tracking details, set **Resource → Tracking**,
+   **Operation → Get Tracking Details** with the same tracking number.
+
+Example output (simplified):
+
+```json
+{
+  "accepted": [
+    {
+      "number": "4PX3003131010785CN",
+      "carrier": 190094,
+      "param": null,
+      "tag": null,
+      "track_info": {
+        "shipping_info": {
+          "shipper_address": { "country": "CN" },
+          "recipient_address": { "country": "US" }
+        },
+        "latest_status": {
+          "status": "Delivered",
+          "sub_status": "Delivered_Other"
+        }
+      }
+    }
+  ],
+  "rejected": []
+}
+```
+
+The node always returns two top-level arrays — `accepted` and `rejected` — so downstream
+nodes can branch on per-number results. Rejected items carry a `code` and `message`
+explaining why the number was not accepted (for example, already registered).
