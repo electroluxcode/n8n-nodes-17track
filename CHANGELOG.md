@@ -1,3 +1,10 @@
+## [1.1.7](https://github.com/electroluxcode/n8n-nodes-17track/compare/v1.1.6...v1.1.7) (2026-12-01)
+
+
+### Bug Fixes
+
+* point credential icon at the SVG that ships in dist ([0231370](https://github.com/electroluxcode/n8n-nodes-17track/commit/0231370903cdebd0b82adc264f6875ac593a4791))
+
 ## [1.1.6](https://github.com/electroluxcode/n8n-nodes-17track/compare/v1.1.5...v1.1.6) (2026-11-30)
 
 
