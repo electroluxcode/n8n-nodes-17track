@@ -7,11 +7,11 @@ tracking for 3500+ carriers.
 
 Workflow execution (manual trigger → 17TRACK):
 
-![Workflow execution](docs/images/workflow-execution.png)
+![Workflow execution](https://raw.githubusercontent.com/electroluxcode/n8n-nodes-17track/main/docs/images/workflow-execution.png)
 
 Node output — structured `accepted` / `rejected` variables with full tracking details:
 
-![Node output](docs/images/output-variables.png)
+![Node output](https://raw.githubusercontent.com/electroluxcode/n8n-nodes-17track/main/docs/images/output-variables.png)
 
 ## Operations
 

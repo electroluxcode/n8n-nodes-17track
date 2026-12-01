@@ -7,7 +7,7 @@ import {
 } from 'n8n-workflow';
 
 export class SeventeenTrackApi implements ICredentialType {
-	icon: Icon = 'file:seventeenTrack.svg';
+	icon: Icon = 'file:seventeenTrackApi.svg';
 
 	name = 'seventeenTrackApi';
 
